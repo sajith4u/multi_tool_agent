@@ -1,0 +1,33 @@
+# --- Python Environment ---
+.venv/
+env/
+venv/
+ENV/
+bin/
+lib/
+# If you are using uv
+.uv/
+
+# --- ADK & App Specifics ---
+.env
+.adk/
+*.log
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Secret Keys (Crucial) ---
+# Never commit your Gemini API keys
+credentials.json
+service-account.json
+
+# --- OS & IDE Specifics ---
+.DS_Store
+.vscode/
+.idea/
+.history/
+
+# --- Build Artifacts ---
+dist/
+build/
+*.egg-info/
